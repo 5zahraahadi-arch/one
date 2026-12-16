@@ -1,0 +1,28 @@
+img {
+    max-width: 100%; 
+}
+a {
+    position: relative;
+}
+ .pencil {
+left:10%
+ }
+ .keyboard {
+    left:30%;
+ }
+ .pens {
+    left:5%;
+ }
+ 
+.container {
+    background-image: url('background.jpg');
+   background-repeat: repeat;
+   background-attachment: fixed;
+   background-size: 100%;
+}
+.center {
+      display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
